@@ -1,0 +1,554 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="RDCHIME.Pages.About"
+             Title="About">
+    <Grid ColumnDefinitions="7*, 3*">
+        <ScrollView Grid.Column="0">
+            <Grid Padding="20, 20, 20, 80">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+                
+                <Label
+                Text="RDCHIME"
+                Grid.Row="0"
+                HorizontalOptions="Center"
+                TextColor="#efcc66"
+                FontAttributes="Bold"
+                FontSize="50.4"
+                FontFamily="OpenSansRegular"
+                TextDecorations="Underline"
+                Margin="0, 0, 0, -5"/>
+                <Label
+                    Text="Regional Design and Creativity Hub on Innovation MSME and Education"
+                    Grid.Row="1"
+                    FontSize="20"
+                    FontFamily="MontserratRegular"
+                    HorizontalTextAlignment="Center"
+                    TextColor="#363636" />
+                <Label
+                Text="CITIZEN'S CHARTER"
+                Grid.Row="2"
+                HorizontalOptions="Center"
+                TextColor="#363636"
+                FontAttributes="Bold"
+                FontSize="35.5"
+                Margin="0, 5, 0, 5"/>
+                <Label
+                Grid.Row="3"
+                Text="Schedule of Availability of Service"
+                TextColor="#363636"
+                HorizontalTextAlignment="Center"
+                FontSize="18"
+                FontFamily="MontserratRegular"
+                FontAttributes="Bold"
+                Margin="0, -5, 0, 5"
+                    />
+
+                <Border 
+                    Grid.Row="4"
+                    BackgroundColor="#BFA043"
+                    HorizontalOptions="Center"
+                    StrokeThickness="0"
+                    Padding="20, 5"
+                    Margin="0, 0, 0, 5">
+
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="15"/>
+                    </Border.StrokeShape>
+
+                    <Label
+                    Text="Monday-Friday | 8:00 AM - 5:00 PM"
+                    TextColor="#363636"
+                    FontAttributes="Bold"
+                    FontSize="15"
+                    FontFamily="MontserratRegular"
+                    HorizontalTextAlignment="Center"
+                    Margin="0, 0, 0, 0"
+                    />
+
+                </Border>
+
+                
+                    <Label Grid.Row="5"
+                        Text="Details like goals, etc. here"
+                        HorizontalOptions="Center"
+                        TextColor="#efcc66"
+                        FontAttributes="Bold"
+                        FontSize="50"
+                        TextDecorations="Underline"
+                        Margin="0, 0, 0, 20"
+                        Grid.Column="0"/>
+                <Grid Grid.Row="6" Margin="20, 0, 20, 20">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="1*"/>
+                        <ColumnDefinition Width="2.5*"/>
+                        <ColumnDefinition Width="2.5*"/>
+                        <ColumnDefinition Width="2.5*"/>
+                        <ColumnDefinition Width="1.5*"/>
+                    </Grid.ColumnDefinitions>
+
+
+
+
+                    <BoxView Color="#293a4c" Grid.Row="0" Grid.Column="0"/>
+                    <Border Grid.Row="0" Grid.Column="0" Stroke="Black" StrokeThickness="2" Padding="10" MaximumHeightRequest="300">
+                        <Label Text="Step"
+                               VerticalOptions="Center"
+                               HorizontalOptions="Center"
+                               TextColor="#efcc66"
+                               FontSize="25"
+                               LineBreakMode="WordWrap"/>
+                    </Border>
+                    <BoxView Color="#293a4c" Grid.Row="0" Grid.Column="1"/>
+                    <Border Grid.Row="0" Grid.Column="1" Stroke="Black" StrokeThickness="2" Padding="10" MaximumHeightRequest="300">
+                        <Label Text="Customer Action"
+                           VerticalOptions="Center"
+                           HorizontalOptions="Center"
+                           TextColor="#efcc66"
+                           FontSize="25"
+                           LineBreakMode="WordWrap"/>
+                    </Border>
+                    <BoxView Color="#293a4c" Grid.Row="0" Grid.Column="2"/>
+                    <Border Grid.Row="0" Grid.Column="2" Stroke="Black" StrokeThickness="2" Padding="10" MaximumHeightRequest="300">
+                        <Label Text="Agency Action"
+                           VerticalOptions="Center"
+                           LineBreakMode="WordWrap"
+                           HorizontalOptions="Center"
+                           TextColor="#efcc66"
+                           FontSize="25"/>
+                    </Border>
+                    <BoxView Color="#293a4c" Grid.Row="0" Grid.Column="3"/>
+                    <Border Grid.Row="0" Grid.Column="3" Stroke="Black" StrokeThickness="2" Padding="10" MaximumHeightRequest="300">
+                        <Label Text="Person In Charge"
+                           VerticalOptions="Center"
+                           LineBreakMode="WordWrap"
+                           HorizontalOptions="Center"
+                           TextColor="#efcc66"
+                           FontSize="25"/>
+                    </Border>
+                    <BoxView Color="#293a4c" Grid.Row="0" Grid.Column="4"/>
+                    <Border Grid.Row="0" Grid.Column="4" Stroke="Black" StrokeThickness="2" Padding="10" MaximumHeightRequest="300">
+                        <Label Text="Time"
+                           VerticalOptions="Center"
+                           LineBreakMode="WordWrap"
+                           HorizontalOptions="Center"
+                           TextColor="#efcc66"
+                           FontSize="25"/>
+                    </Border>
+                    <Border Grid.Row="1" Grid.Column="0" Stroke="Black" StrokeThickness="2" Padding="10" MaximumHeightRequest="300">
+                        <Label Text="1"
+                           VerticalOptions="Center"
+                           LineBreakMode="WordWrap"
+                           HorizontalOptions="Center"
+                           TextColor="#293a4c"
+                           FontSize="31"/>
+                    </Border>
+                    <Border Grid.Row="1" Grid.Column="1" Stroke="Black" StrokeThickness="2" Padding="10" MaximumHeightRequest="300">
+
+                        <VerticalStackLayout VerticalOptions="Center" HorizontalOptions="Center">
+                            <Label Text="Log in and indicate the objective of the visitor and name of the person to be visited." 
+                                       TextColor="#293a4c" 
+                                       FontSize="16"
+                                       LineBreakMode="WordWrap"
+                                       FontFamily="MontserratRegular"
+                                       HorizontalTextAlignment="Center"/>
+
+                            <Label Text="Ilagay ang pangalan kasama ang pakay kung bakit bumisita at pangalan ng taong nais bisitahin." 
+                                       TextColor="#293a4c" 
+                                       FontSize="16"
+                                       LineBreakMode="WordWrap"
+                                       FontFamily="MontserratRegular" 
+                                       Margin="0, 15, 0, 0"
+                                       HorizontalTextAlignment="Center"/>
+                        </VerticalStackLayout>
+
+                    </Border>
+                    <Border Grid.Row="1" Grid.Column="2" Stroke="Black" StrokeThickness="2" Padding="10" MaximumHeightRequest="300">
+
+                        <VerticalStackLayout VerticalOptions="Center" HorizontalOptions="Center">
+                            <Label Text="Public Assistance and Complaint Desk Officer (PACDO) will provide the visitors logbook and endorse to the concerned personnel." 
+                                       TextColor="#293a4c" 
+                                       LineBreakMode="WordWrap"
+                                       FontSize="16"
+                                       HorizontalTextAlignment="Center"
+                                       FontFamily="MontserratRegular" />
+
+                            <Label Text="Ibigay sa bisita ang logbook at ihatid sa taong kinauukulan." 
+                                       TextColor="#293a4c" 
+                                       FontSize="16"
+                                       LineBreakMode="WordWrap"
+                                       HorizontalTextAlignment="Center"
+                                       FontFamily="MontserratRegular"
+                                       Margin="0, 15, 0, 0"/>
+                        </VerticalStackLayout>
+
+
+                    </Border>
+                    <Border Grid.Row="1" Grid.Column="3" Stroke="Black" StrokeThickness="2" Padding="10" MaximumHeightRequest="300">
+
+                        <VerticalStackLayout VerticalOptions="Center" HorizontalOptions="Center">
+                            <Label Text="NSgiron / UGMDollete / TRSager / JJPMedina / RDMASanAntonio / RMSalabao / AMMGenova / DMSJuarez / RACAdvincula / RTBalubayan" 
+                                       TextColor="#293a4c" 
+                                       FontSize="16"
+                                       LineBreakMode="WordWrap"
+                                       HorizontalTextAlignment="Center"
+                                       FontFamily="MontserratRegular" />
+                        </VerticalStackLayout>
+
+
+                    </Border>
+                    <Border Grid.Row="1" Grid.Column="4" Stroke="Black" StrokeThickness="2" Padding="10" MaximumHeightRequest="300">
+
+                        <VerticalStackLayout VerticalOptions="Center" HorizontalOptions="Center">
+                            <Label Text="10-30 MINS" 
+                                       TextColor="#293a4c" 
+                                       FontSize="16"
+                                       LineBreakMode="WordWrap"
+                                       FontFamily="MontserratRegular" />
+                        </VerticalStackLayout>
+
+
+                    </Border>
+                    <Border Grid.Row="2" Grid.Column="0" Stroke="Black" StrokeThickness="2" Padding="10" MaximumHeightRequest="300">
+                        <Label Text="2"
+                                   VerticalOptions="Center"
+                                   LineBreakMode="WordWrap"
+                                   HorizontalOptions="Center"
+                                   TextColor="#293a4c"
+                                   FontSize="31"/>
+                    </Border>
+                    <Border Grid.Row="2" Grid.Column="1" Stroke="Black" StrokeThickness="2" Padding="10" MaximumHeightRequest="300">
+
+                        <VerticalStackLayout VerticalOptions="Center" HorizontalOptions="Center">
+                            <Label Text="Proceed to the specific person to be visited." 
+                                       TextColor="#293a4c" 
+                                       FontSize="16"
+                                       LineBreakMode="WordWrap"
+                                       HorizontalTextAlignment="Center"
+                                       FontFamily="MontserratRegular" />
+
+                            <Label Text="Magpunta sa tiyak na taong bibisitahin." 
+                                       TextColor="#293a4c" 
+                                       FontSize="16"
+                                       LineBreakMode="WordWrap"
+                                       HorizontalTextAlignment="Center"
+                                       FontFamily="MontserratRegular" 
+                                       Margin="0, 15, 0, 0"/>
+                        </VerticalStackLayout>
+
+
+                    </Border>
+                    <Border Grid.Row="2" Grid.Column="2" Stroke="Black" StrokeThickness="2" Padding="10" MaximumHeightRequest="300">
+
+                        <VerticalStackLayout VerticalOptions="Center" HorizontalOptions="Center">
+                            <Label Text="Attend to the customer and discuss services being requested. Provide references and other materials." 
+                                       TextColor="#293a4c" 
+                                       HorizontalTextAlignment="Center"
+                                       FontSize="16"
+                                       LineBreakMode="WordWrap"
+                                       FontFamily="MontserratRegular" />
+
+                            <Label Text="Bigyan ng kaukulang pansin at serbisyo and bisita. Magbigay ng kinakailangang impormasyon at angkop na mga babasahin at lathalain." 
+                                       TextColor="#293a4c" 
+                                       FontSize="16"
+                                       LineBreakMode="WordWrap"
+                                       HorizontalTextAlignment="Center"
+                                       FontFamily="MontserratRegular"
+                                       Margin="0, 15, 0, 0"  />
+                        </VerticalStackLayout>
+
+
+                    </Border>
+                    <Border Grid.Row="2" Grid.Column="3" Stroke="Black" StrokeThickness="2" Padding="10" MaximumHeightRequest="300">
+
+                        <VerticalStackLayout VerticalOptions="Center" HorizontalOptions="Center">
+                            <Label Text="SETUP
+                         UGMDollete / TRSager / RDMASanAntonio / AMMGenova" 
+                                       TextColor="#293a4c" 
+                                       FontSize="16"
+                                       LineBreakMode="WordWrap"
+                                       HorizontalTextAlignment="Center"
+                                       FontFamily="MontserratRegular" />
+
+                        </VerticalStackLayout>
+
+
+                    </Border>
+                    <Border Grid.Row="2" Grid.Column="4" Stroke="Black" StrokeThickness="2" Padding="10" MaximumHeightRequest="300">
+
+                        <VerticalStackLayout VerticalOptions="Center" HorizontalOptions="Center">
+                            <Label Text="10-30 MINS" 
+                                       TextColor="#293a4c" 
+                                       FontSize="16"
+                                       LineBreakMode="WordWrap"
+                                       FontFamily="MontserratRegular" />
+
+                        </VerticalStackLayout>
+
+
+                    </Border>
+                    <Border Grid.Row="3" Grid.Column="0" Stroke="Black" StrokeThickness="2" Padding="10" MaximumHeightRequest="300">
+                        <Label Text="3"
+                                   VerticalOptions="Center"
+                                   HorizontalOptions="Center"
+                                   TextColor="#293a4c"
+                                   LineBreakMode="WordWrap"
+                                   FontSize="31"/>
+                    </Border>
+                    <Border Grid.Row="3" Grid.Column="1" Stroke="Black" StrokeThickness="2" Padding="10" MaximumHeightRequest="300">
+
+                        <VerticalStackLayout VerticalOptions="Center" HorizontalOptions="Center">
+                            <Label Text="Accomplish the customer satisfaction form (CSF) provided by the concerned staff." 
+                                       TextColor="#293a4c" 
+                                       HorizontalTextAlignment="Center"
+                                       FontSize="16"
+                                       LineBreakMode="WordWrap"
+                                       FontFamily="MontserratRegular" />
+
+                            <Label Text="Sagutan ang customer satisfaction form (CSF) na ibinigay ng bisitang empleyado. "
+                                       TextColor="#293a4c" 
+                                       HorizontalTextAlignment="Center"
+                                       FontSize="16"
+                                       LineBreakMode="WordWrap"
+                                       FontFamily="MontserratRegular"
+                                       Margin="0, 15, 0, 0"  />
+                        </VerticalStackLayout>
+
+
+                    </Border>
+                    <Border Grid.Row="3" Grid.Column="2" Stroke="Black" StrokeThickness="2" Padding="10" MaximumHeightRequest="300">
+
+                        <VerticalStackLayout VerticalOptions="Center" HorizontalOptions="Center">
+                            <Label Text="Retrieve and sign the accomplished CSF." 
+                                       HorizontalTextAlignment="Center"
+                                       TextColor="#293a4c" 
+                                       LineBreakMode="WordWrap"
+                                       FontSize="16"
+                                       FontFamily="MontserratRegular" />
+
+                            <Label Text="Kuhanin at lagdaan and CSF matapos sagutan ng bisita." 
+                                       TextColor="#293a4c" 
+                                       HorizontalTextAlignment="Center"
+                                       FontSize="16"
+                                       LineBreakMode="WordWrap"
+                                       FontFamily="MontserratRegular"
+                                       Margin="0, 15, 0, 0"  />
+                        </VerticalStackLayout>
+
+
+                    </Border>
+                    <Border Grid.Row="3" Grid.Column="3" Stroke="Black" StrokeThickness="2" Padding="10" MaximumHeightRequest="300">
+
+                        <VerticalStackLayout VerticalOptions="Center" HorizontalOptions="Center">
+                            <Label Text="CONCERNED PERSON" 
+                                       TextColor="#293a4c" 
+                                       FontSize="16"
+                                       LineBreakMode="WordWrap"
+                                       HorizontalTextAlignment="Center"
+                                       FontFamily="MontserratRegular" />
+
+                            <Label Text="NSGiron / UGMDollete / TRSager / JJPMedina / RDMASanAntonio / RMSalabao / AMMGenova / DMJuarez / RACAdvincula / RTBalubayan" 
+                                       TextColor="#293a4c" 
+                                       FontSize="16"
+                                       LineBreakMode="WordWrap"
+                                       HorizontalTextAlignment="Center"
+                                       FontFamily="MontserratRegular"
+                                       Margin="0, 15, 0, 0"  />
+                        </VerticalStackLayout>
+
+
+                    </Border>
+                    <Border Grid.Row="3" Grid.Column="4" Stroke="Black" StrokeThickness="2" Padding="10" MaximumHeightRequest="300">
+
+                        <VerticalStackLayout VerticalOptions="Center" HorizontalOptions="Center">
+                            <Label Text="10 MINS" 
+                                       TextColor="#293a4c" 
+                                       FontSize="16"
+                                       LineBreakMode="WordWrap"
+                                       FontFamily="MontserratRegular" />
+
+                        </VerticalStackLayout>
+
+
+                    </Border>
+                </Grid>
+            </Grid>
+        </ScrollView>
+
+
+
+        <ScrollView Grid.Column="1">
+            <VerticalStackLayout HorizontalOptions="Center" Margin="20, 20, 20, 80" Spacing="25">
+                <Label Text="Organizational Chart"
+                   FontSize="20"
+                   FontAttributes="Bold"
+                   FontFamily="MontserratRegular"
+                   HorizontalTextAlignment="Center"
+                   Margin="0, 0, 0, 10"
+                   />
+                <VerticalStackLayout HorizontalOptions="Center">
+                    <Ellipse
+                        WidthRequest="100"
+                        HeightRequest="100"
+                        Fill="#293a4c"
+                        Margin="0, 0, 0, 0"
+                        />
+                    <Label Text="Dr. Nancy T. Pascual"
+                       HorizontalTextAlignment="Center"
+                       Margin="0, 10, 0, 0"
+                       FontAttributes="Bold"
+                       FontSize="15"
+                       FontFamily="MontserratRegular"
+                           />
+                    <Label Text="University President"
+                       HorizontalTextAlignment="Center"
+                       Margin="0, 0, 0, 0"
+                       FontAttributes="None"
+                       FontSize="12"
+                       FontFamily="MontserratRegular"
+                           />
+                </VerticalStackLayout>
+
+                <VerticalStackLayout HorizontalOptions="Center">
+                    <Ellipse
+                        WidthRequest="100"
+                        HeightRequest="100"
+                        Fill="#293a4c"
+                        Margin="0, 0, 0, 0"
+                        />
+                    <Label Text="Dr. Marites M. Rio"
+                       HorizontalTextAlignment="Center"
+                       Margin="0, 10, 0, 0"
+                       FontAttributes="Bold"
+                       FontSize="15"
+                       FontFamily="MontserratRegular"
+                           />
+                    <Label Text="Vice President RDEP"
+                       HorizontalTextAlignment="Center"
+                       Margin="0, 0, 0, 0"
+                       FontAttributes="None"
+                       FontSize="12"
+                       FontFamily="MontserratRegular"
+                           />
+                </VerticalStackLayout>
+
+                <VerticalStackLayout HorizontalOptions="Center">
+                    <Ellipse
+                        WidthRequest="100"
+                        HeightRequest="100"
+                        Fill="#293a4c"
+                        Margin="0, 0, 0, 0"
+                />
+                    <Label Text="Prof. Jerry C. Esperanza"
+                       HorizontalTextAlignment="Center"
+                       Margin="0, 10, 0, 0"
+                       FontAttributes="Bold"
+                       FontSize="15"
+                       FontFamily="MontserratRegular"
+                           />
+                    <Label Text="Staff, RDCHIME"
+                       HorizontalTextAlignment="Center"
+                       Margin="0, 0, 0, 0"
+                       FontAttributes="None"
+                       FontSize="12"
+                       FontFamily="MontserratRegular"
+                           />
+                </VerticalStackLayout>
+
+                <VerticalStackLayout>
+                    <Ellipse
+                        WidthRequest="100"
+                        HeightRequest="100"
+                        Fill="#293a4c"
+                        Margin="0, 0, 0, 0"
+                />
+                    <Label Text="Dr. Angeluzel Tonido-Reyes"
+                       HorizontalTextAlignment="Center"
+                       Margin="0, 10, 0, 0"
+                       FontAttributes="Bold"
+                       FontSize="15"
+                       FontFamily="MontserratRegular"
+                           />
+                    <Label Text="Head, RDCHIME"
+                       HorizontalTextAlignment="Center"
+                       Margin="0, 0, 0, 0"
+                       FontAttributes="None"
+                       FontSize="12"
+                       FontFamily="MontserratRegular"
+                           />
+                </VerticalStackLayout>
+
+                
+                
+                
+                
+                <Grid ColumnSpacing="20" ColumnDefinitions="*, *" HorizontalOptions="Center">
+                    <VerticalStackLayout HorizontalOptions="Center" Grid.Column="0">
+                        <Ellipse
+                            WidthRequest="100"
+                            HeightRequest="100"
+                            Fill="#293a4c"
+                            Margin="0, 0, 0, 0"
+                />
+
+                        <Label Text="Ms. Elisha Gabrielle R. Briones" 
+                               FontSize="15" 
+                               FontAttributes="Bold" 
+                               FontFamily="MontserratRegular"
+                               LineBreakMode="WordWrap"
+                               Margin="0, 10, 0, 0"
+                />
+                        <Label Text="Animator, RDCHIME"
+                               HorizontalTextAlignment="Center"
+                               Margin="0, 0, 0, 0"
+                               FontAttributes="None"
+                               FontSize="12"
+                               LineBreakMode="WordWrap"
+                               FontFamily="MontserratRegular"
+                />
+                    </VerticalStackLayout>
+
+                    <VerticalStackLayout HorizontalOptions="Center" Grid.Column="1">
+                        <Ellipse
+                            WidthRequest="100"
+                            HeightRequest="100"
+                            Fill="#293a4c"
+                            Margin="0, 0, 0, 0"
+                    />
+
+                        <Label Text="Mr. Dominick Agarin" 
+                               FontSize="15" 
+                               FontAttributes="Bold" 
+                               FontFamily="MontserratRegular"
+                               LineBreakMode="WordWrap"
+                               Margin="0, 10, 0, 0"
+                />
+                        <Label Text="Staff, RDCHIME"
+                               HorizontalTextAlignment="Center"
+                               Margin="0, 0, 0, 0"
+                               FontAttributes="None"
+                               FontSize="12"
+                               LineBreakMode="WordWrap"
+                               FontFamily="MontserratRegular"
+                />
+                    </VerticalStackLayout>
+                </Grid>
+            </VerticalStackLayout>
+        </ScrollView>
+    </Grid>
+</ContentPage>

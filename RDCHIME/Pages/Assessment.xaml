@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="RDCHIME.Pages.Assessment"
+             BackgroundColor="#f2f5f8"
+             xmlns:dg="clr-namespace:Maui.DataGrid;assembly=Maui.DataGrid"
+             Title="Assessment">
+    <VerticalStackLayout
+        >
+
+        <HorizontalStackLayout 
+            Spacing="20"
+            Margin="0,40,0,20"
+            VerticalOptions="Center"
+            HeightRequest="100"
+            HorizontalOptions="Center">
+            <Border
+                StrokeShape="RoundRectangle 50"
+                WidthRequest="80"
+                HeightRequest="80"
+                BackgroundColor="White"
+                >
+                <Border.Shadow>
+                    <Shadow Brush="DimGray" Offset="1,1" Opacity="0.2"/>
+                </Border.Shadow>
+                <Image
+                    Aspect="AspectFill"
+                    Source="dost.png"/>
+            </Border>
+            <Border
+                StrokeShape="RoundRectangle 50"
+                WidthRequest="80"
+                HeightRequest="80"
+                BackgroundColor="White"
+                >
+                <Border.Shadow>
+                    <Shadow Brush="DimGray" Offset="1,1" Opacity="0.2"/>
+                </Border.Shadow>
+                <Image
+                    Aspect="AspectFill"
+                    Source="tesda.png"/>
+            </Border>
+
+            <VerticalStackLayout VerticalOptions="Center" >
+                <Label
+                    Text="Assessment"
+                    FontFamily="MontserratRegular"
+                    FontSize="24"
+                    FontAttributes="Bold"
+                    HorizontalTextAlignment="Center"/>
+                <Label
+                    Text="Applications"
+                    FontFamily="Archive"
+                    FontSize="30"
+                    CharacterSpacing="2"
+                    HorizontalTextAlignment="Center"/>
+            </VerticalStackLayout>
+
+            <Border
+                StrokeShape="RoundRectangle 50"
+                WidthRequest="80"
+                HeightRequest="80"
+                BackgroundColor="White"
+                Padding="10"
+                >
+                <Border.Shadow>
+                    <Shadow Brush="DimGray" Offset="1,1" Opacity="0.2"/>
+                </Border.Shadow>
+                <Image
+                    Aspect="AspectFill"
+                    Source="rdchime_logo.jpg"/>
+            </Border>
+            <Border
+                StrokeShape="RoundRectangle 50"
+                WidthRequest="80"
+                HeightRequest="80"
+                BackgroundColor="White"
+                >
+                <Border.Shadow>
+                    <Shadow Brush="DimGray" Offset="1,1" Opacity="0.2"/>
+                </Border.Shadow>
+                <Image
+                    Aspect="AspectFill"
+                    Source="urs.png"/>
+            </Border>
+            
+        </HorizontalStackLayout>
+
+  
+            <Border
+                 BackgroundColor="White"
+                 StrokeShape="RoundRectangle 40"
+                 StrokeThickness="0"
+                 Padding="10, 20, 10, 30"
+                 Margin="40,0" 
+                 >
+            <Border.Shadow>
+                <Shadow Brush="DimGray" Offset="1,1" Opacity="0.2"/>
+            </Border.Shadow>
+            <VerticalStackLayout>
+                <SearchBar WidthRequest="300" HorizontalOptions="Start"
+                           Margin="20, 10" Placeholder="Search..." 
+                           SearchIconColor="DimGray" BackgroundColor="#eef1f5"
+                           TextChanged="SearchBar_TextChanged" x:Name="textSearch"
+                           FontFamily="Poppins"/>
+                <Border
+                     StrokeShape="RoundRectangle 10"
+                     HeightRequest="500"
+                     VerticalOptions="Start"
+                     Margin="20,0"
+                     >
+                    <Border.Shadow>
+                        <Shadow Brush="DimGray" Offset="1,1" Opacity="0.2"/>
+                    </Border.Shadow>
+                    <dg:DataGrid HeaderBackground="#293a4c" 
+                          ItemsSource="{Binding ApplicationList}" 
+                          RowTappedCommand="{Binding RowTapped}"
+                          x:Name="ApplicationTable"
+                          RowHeight="40"
+                          BorderColor="Transparent"
+                          SortingEnabled="True"
+                          ItemSelected="ApplicationTable_ItemSelected"
+                          
+                       >
+                        
+                        <dg:DataGrid.RowsBackgroundColorPalette>
+                            <dg:PaletteCollection>
+                                <Color>#F2F2F2</Color>
+                                <Color>#FFFFFF</Color>
+                            </dg:PaletteCollection>
+                        </dg:DataGrid.RowsBackgroundColorPalette>
+                        <dg:DataGrid.Columns>
+                            <dg:DataGridColumn  Width="1*" HorizontalContentAlignment="Center" VerticalContentAlignment="Center">
+                                <dg:DataGridColumn.FormattedTitle>
+                                    <FormattedString>
+                                        <Span Text="Ref No." TextColor="#f5c843" FontFamily="MontserratRegular" FontAttributes="Bold"/>
+                                    </FormattedString>
+                                </dg:DataGridColumn.FormattedTitle>
+
+                                <dg:DataGridColumn.CellTemplate>
+                                    <DataTemplate >
+                                        <Label
+                                             Text="{Binding reference}"
+                                             HorizontalTextAlignment="Center" VerticalTextAlignment="Center" HorizontalOptions="Center"/>
+                                    </DataTemplate>
+                                </dg:DataGridColumn.CellTemplate>
+                            </dg:DataGridColumn>
+
+                            <dg:DataGridColumn Width="200">
+                                <dg:DataGridColumn.FormattedTitle>
+                                    <FormattedString>
+                                        <Span Text="ULI" TextColor="#f5c843" FontFamily="MontserratRegular" FontAttributes="Bold" />
+                                    </FormattedString>
+
+                                </dg:DataGridColumn.FormattedTitle>
+                                <dg:DataGridColumn.CellTemplate>
+                                    <DataTemplate>
+                                        <Label
+                                            Text="{Binding uli}"
+                                             HorizontalTextAlignment="Center" VerticalTextAlignment="Center" />
+                                    </DataTemplate>
+                                </dg:DataGridColumn.CellTemplate>
+                            </dg:DataGridColumn>
+
+                            <dg:DataGridColumn  Width="200" SortingEnabled="True">
+                                <dg:DataGridColumn.FormattedTitle>
+                                    <FormattedString>
+                                        <Span Text="Full name" TextColor="#f5c843"  FontFamily="MontserratRegular" FontAttributes="Bold" />
+                                    </FormattedString>
+                                </dg:DataGridColumn.FormattedTitle>
+                                <dg:DataGridColumn.CellTemplate>
+                                    <DataTemplate>
+                                        <Label
+                                             Text="{Binding fullname}"
+                                             HorizontalTextAlignment="Center" VerticalTextAlignment="Center"/>
+                                    </DataTemplate>
+                                </dg:DataGridColumn.CellTemplate>
+                            </dg:DataGridColumn>
+
+                            <dg:DataGridColumn Width="100">
+                                <dg:DataGridColumn.FormattedTitle>
+                                    <FormattedString>
+                                        <Span Text="Sex" TextColor="#f5c843"  FontFamily="MontserratRegular" FontAttributes="Bold"/>
+                                    </FormattedString>
+                                </dg:DataGridColumn.FormattedTitle>
+                                <dg:DataGridColumn.CellTemplate>
+                                    <DataTemplate>
+                                        <Label
+                                             Text="{Binding sex}"
+                                             HorizontalTextAlignment="Center" VerticalTextAlignment="Center"/>
+                                    </DataTemplate>
+                                </dg:DataGridColumn.CellTemplate>
+                            </dg:DataGridColumn>
+
+                            <dg:DataGridColumn >
+                                <dg:DataGridColumn.FormattedTitle>
+                                    <FormattedString>
+                                        <Span Text="Application" TextColor="#f5c843"  FontFamily="MontserratRegular" FontAttributes="Bold"/>
+                                    </FormattedString>
+                                </dg:DataGridColumn.FormattedTitle>
+                                <dg:DataGridColumn.CellTemplate>
+                                    <DataTemplate>
+                                        <Label
+                                             Text="{Binding application}"
+                                             HorizontalTextAlignment="Center" VerticalTextAlignment="Center"/>
+                                    </DataTemplate>
+                                </dg:DataGridColumn.CellTemplate>
+                            </dg:DataGridColumn>
+
+                            <dg:DataGridColumn >
+                                <dg:DataGridColumn.FormattedTitle>
+                                    <FormattedString>
+                                        <Span Text="Client Type" TextColor="#f5c843"  FontFamily="MontserratRegular" FontAttributes="Bold"/>
+                                    </FormattedString>
+                                </dg:DataGridColumn.FormattedTitle>
+                                <dg:DataGridColumn.CellTemplate>
+                                    <DataTemplate>
+                                        <Label
+                                             Text="{Binding ClientType}"
+                                             HorizontalTextAlignment="Center" VerticalTextAlignment="Center"/>
+                                    </DataTemplate>
+                                </dg:DataGridColumn.CellTemplate>
+                            </dg:DataGridColumn>
+
+                            <dg:DataGridColumn>
+                                <dg:DataGridColumn.FormattedTitle>
+                                    <FormattedString>
+                                        <Span Text="School/Company" TextColor="#f5c843"  FontFamily="MontserratRegular" FontAttributes="Bold"/>
+                                    </FormattedString>
+                                </dg:DataGridColumn.FormattedTitle>
+                                <dg:DataGridColumn.CellTemplate>
+                                    <DataTemplate>
+                                        <Label
+                                             Text="{Binding schoolCompany}"
+                                             HorizontalTextAlignment="Center" VerticalTextAlignment="Center"/>
+                                    </DataTemplate>
+                                </dg:DataGridColumn.CellTemplate>
+                            </dg:DataGridColumn>
+
+                            <dg:DataGridColumn >
+                                <dg:DataGridColumn.FormattedTitle>
+                                    <FormattedString>
+                                        <Span Text="Submitted" TextColor="#f5c843"  FontFamily="MontserratRegular" FontAttributes="Bold"/>
+                                    </FormattedString>
+                                </dg:DataGridColumn.FormattedTitle>
+                                <dg:DataGridColumn.CellTemplate>
+                                    <DataTemplate>
+                                        <Label
+                                             Text="{Binding submittedDate}"
+                                             HorizontalTextAlignment="Center" VerticalTextAlignment="Center"/>
+                                    </DataTemplate>
+                                </dg:DataGridColumn.CellTemplate>
+                            </dg:DataGridColumn>
+
+                        </dg:DataGrid.Columns>
+                    </dg:DataGrid>
+                </Border>
+            </VerticalStackLayout>
+
+                
+            </Border>
+        
+       
+        
+       
+    </VerticalStackLayout>
+</ContentPage>

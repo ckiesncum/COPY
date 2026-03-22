@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="RDCHIME.Pages.PostForm"
+             BackgroundColor="#f2f5f8"
+             NavigationPage.HasBackButton="False"
+             xmlns:toolkit="http://schemas.microsoft.com/dotnet/2022/maui/toolkit"
+             Title="PostForm">
+    <Grid HorizontalOptions="Fill" VerticalOptions="Fill" IsClippedToBounds="True">
+        <VerticalStackLayout
+            >
+        
+            <HorizontalStackLayout             
+                BackgroundColor="#293a4c"              
+                HeightRequest="50"              
+                Margin="35,20,55,0"
+                >
+                <ImageButton
+                    IsEnabled="True"
+                    x:Name="backButton"
+                    Source="back.png"
+                    Background="Transparent"
+                    HeightRequest="5"
+                    Aspect="AspectFit"
+                    Clicked="ImageButton_Clicked"
+                    />
+                
+                
+                <Label 
+                    Text="Add post"
+                    FontSize="17"
+                    TextColor="White"
+                    FontFamily="Montserrat-Regular"
+                    VerticalOptions="Center"/>
+
+            
+            </HorizontalStackLayout>
+
+            <VerticalStackLayout       
+                BackgroundColor="White"             
+                MaximumHeightRequest="650"  
+                Padding="0,0,0,20"
+                Margin="35,0,55,0"
+            >
+
+                <Editor
+                    IsEnabled="True"
+                    Placeholder="Write something..."
+                    AutoSize="TextChanges"
+                    Margin="30,10,30,0"
+                    HeightRequest="300"
+                    x:Name="PostContent"
+                    MaximumHeightRequest="300"
+                       />
+
+                <ImageButton       
+                    IsEnabled="True"
+                    Source="gallery.png"
+                    x:Name="PostImage"
+                    HeightRequest="50"
+                    Aspect="AspectFit"
+                    Margin="35,0,0,0"
+                    HorizontalOptions="Start"
+                    Clicked="ImageButton_Clicked_1"
+                    
+                    />
+
+
+                <Button
+                     x:Name="uploadPost"
+                     IsEnabled="True"
+                     WidthRequest="120"
+                     Text="Post"
+                     Margin="0,10,30,0"
+                     BackgroundColor="#293a4c"     
+                     HorizontalOptions="End"
+                     Clicked="Button_Clicked"
+                     
+                        />
+
+
+            </VerticalStackLayout>
+        </VerticalStackLayout>
+
+        <Border 
+            x:Name="ProgressBorder"
+            BackgroundColor="White"    
+            StrokeShape="RoundRectangle 10"
+            WidthRequest="300"
+            HorizontalOptions="Center"
+            IsVisible="False"
+            VerticalOptions="Center">
+            <Border.Shadow>
+                <Shadow Brush="Black" Opacity="0.2"  Offset="4,4" />
+            </Border.Shadow>
+            <VerticalStackLayout>
+                <Label
+                    Text="Uploading..."
+                    Margin="15,15,0,0"/>
+                <ProgressBar
+                    x:Name="progressBar"    
+                    HeightRequest="40"
+                    WidthRequest="270"
+                    ProgressColor="#293a4c"
+                    />      
+            </VerticalStackLayout>
+            
+        </Border>
+    </Grid>
+    
+</ContentPage>

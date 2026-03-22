@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="RDCHIME.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:RDCHIME"
+    Shell.FlyoutBehavior="Locked"
+    FlyoutWidth="200"
+    FlyoutBackgroundColor="#293a4c"
+    xmlns:pages="clr-namespace:RDCHIME.Pages"
+    Shell.TabBarIsVisible="False"
+    Shell.NavBarIsVisible="False"
+    >
+
+
+    <Shell.Resources>
+
+        <Style Class="FlyoutItemLabelStyle" TargetType="Label">
+            <Setter Property="FontFamily" Value="MontserratRegular" />
+            <Setter Property="FontSize"   Value="15" />
+            <Setter Property="TextColor"  Value="White"/>
+        </Style>
+
+    </Shell.Resources>
+    <Shell.FlyoutHeader>
+        <StackLayout
+            Margin="0, 40, 0, 0">
+            <Image
+                Source="rdchime.png"
+                HeightRequest="80"
+                WidthRequest="200"
+                Aspect="AspectFit"/>
+            
+        </StackLayout>
+        
+    </Shell.FlyoutHeader>
+
+    <FlyoutItem  FlyoutDisplayOptions="AsMultipleItems" StyleClass="FlyoutItemLabelStyle" >
+        <Tab Title="Dashboard" FlyoutIcon="dashboard.png">
+            <ShellContent 
+                ContentTemplate="{DataTemplate local:MainPage}"
+                />
+        </Tab>
+
+
+        <Tab Title="Schedule"  FlyoutIcon="schedule.png">
+            <ShellContent 
+             ContentTemplate="{DataTemplate pages:Schedule}"/>
+        </Tab>
+
+        <Tab Title="Inventory" FlyoutIcon="inventory.png">
+            <ShellContent 
+            ContentTemplate="{DataTemplate pages:Inventory}"
+            />
+        </Tab>
+
+
+        <Tab Title="Assessment" FlyoutIcon="assessment.png" >
+            <ShellContent 
+            ContentTemplate="{DataTemplate pages:Assessment}"/>
+        </Tab>
+
+        <Tab Title="About" FlyoutIcon="about.png">
+            <ShellContent 
+            ContentTemplate="{DataTemplate pages:About}"
+            />
+        </Tab>
+
+    
+       
+
+    </FlyoutItem>
+
+    <Shell.FlyoutFooter 
+       
+        >
+        <HorizontalStackLayout WidthRequest="200" VerticalOptions="Center" Margin="0,0,0,30" >
+          
+            <Image
+                VerticalOptions="Center"
+                HeightRequest="20"
+                Source="exit.png"
+                Margin="30,0, 0, 40"
+                />
+            <Label
+                Margin="5,0, 0, 39"
+                WidthRequest="200"
+                Text="Exit"
+                TextColor="White"
+                FontSize="20"
+                HorizontalTextAlignment="Start"
+                VerticalTextAlignment="Center"
+                VerticalOptions="Center"
+                
+                >
+                <Label.GestureRecognizers>
+                    <TapGestureRecognizer Tapped="ExitApp"/>
+                </Label.GestureRecognizers>
+            </Label>
+        </HorizontalStackLayout>
+    </Shell.FlyoutFooter>
+
+
+</Shell>

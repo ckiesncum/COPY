@@ -1,0 +1,233 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage x:Name="root" xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             BackgroundColor="#f2f5f8"
+             NavigationPage.HasBackButton="False"
+             xmlns:controls="clr-namespace:Plugin.Maui.Calendar.Controls;assembly=Plugin.Maui.Calendar"
+             xmlns:Model="clr-namespace:RDCHIME.Models"
+             xmlns:toolkit="http://schemas.microsoft.com/dotnet/2022/maui/toolkit"
+             x:Class="RDCHIME.MainPage">
+
+    <Grid x:Name="gridarea" HorizontalOptions="Center" >
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="4*"/>
+            <ColumnDefinition Width="3*"/>
+        </Grid.ColumnDefinitions>
+        
+        <ScrollView Grid.Column="0" >
+            <VerticalStackLayout 
+                HorizontalOptions="Center"
+                >
+                <StackLayout                
+                    Margin="0,20,0,0"          
+                   >
+                    <toolkit:MediaElement
+                        ShouldLoopPlayback="True"
+                        Source="embed://rdchime.mp4"
+                        x:Name="videoElement"
+                        WidthRequest="700"
+                        HeightRequest="393"/>
+
+                </StackLayout>
+              
+                   
+                <Border
+                     Margin="0,20,0,0"
+                     Stroke="#d5dee6"
+                     StrokeThickness="2"
+                     StrokeShape="RoundRectangle 10"
+                     Background="#ffffff"
+                     Padding="16,8"
+                     WidthRequest="700"
+                     HorizontalOptions="Center"
+                     >
+                    <Border.Shadow>
+                        <Shadow Brush="DimGray" Offset="1,1" Opacity="0.2" />
+                    </Border.Shadow>
+                    <HorizontalStackLayout
+                        VerticalOptions="Center" >
+
+                        <Image 
+                             Source="rdchime_logo.jpg" 
+                             WidthRequest="30" />
+                        <Border
+                             Margin="10,0,0,0"
+                             Stroke="#d5dee6"
+                             StrokeThickness="2"
+                             StrokeShape="RoundRectangle 10"
+                             Background="#f2f5f8"
+                             Padding="16,8"
+                             WidthRequest="620"
+                             HorizontalOptions="Center"           
+                             >
+                            <Border.GestureRecognizers>
+                                <TapGestureRecognizer Tapped="TapGestureRecognizer_Tapped"/>
+                            </Border.GestureRecognizers>
+                            <Label
+                                Text="Write something..."
+                                TextColor="#252a23"
+                                />
+                        </Border>
+
+
+                    </HorizontalStackLayout>
+                </Border>
+
+                <CollectionView ItemsSource="{Binding Posts}" HorizontalOptions="Center"> 
+                    <CollectionView.ItemTemplate>
+                        <DataTemplate>
+                            <Border                  
+                                Margin="0,20,0,0"
+                                Stroke="#d5dee6"
+                                StrokeThickness="2"
+                                StrokeShape="RoundRectangle 10"
+                                Background="#ffffff"
+                                Padding="20"
+                                WidthRequest="700"
+                                HorizontalOptions="Center"
+                                
+                                  > 
+                                <Border.Shadow>
+                                    <Shadow Brush="DimGray" Offset="1,1" Opacity="0.2"/>
+                                </Border.Shadow>
+
+                                <VerticalStackLayout>
+
+                                    <HorizontalStackLayout
+                                        VerticalOptions="Center" >
+
+                                        <Image 
+                                            Source="rdchime_logo.jpg" 
+                                            WidthRequest="30" />
+                                        <VerticalStackLayout
+                                            >
+                                            <Label
+                                                Text="RDCHIME Office"
+                                                TextColor="Black"
+                                                FontFamily="MontserratRegular"
+                                                FontAttributes="Bold"
+                                                Margin="10,5,0,0"/>
+                                            <Label
+                                                Text="{Binding postDate, StringFormat='{0:MMM dd, yyyy a\\t\\ h:mm tt}'}"
+                                                TextColor="DimGray"
+                                                FontFamily="MontserratRegular"
+                                                Margin="10,0,0,0"
+                                                FontSize="12"/>
+                                        </VerticalStackLayout>
+                                    </HorizontalStackLayout>
+                                    <Label
+                                        Text="{Binding postDescription}"
+                                        Margin="5, 5, 0, 0"
+                                        />
+                                    <Image
+                                        Margin="5, 0, 5, 0"
+                                        Aspect="AspectFit"
+                                        Source="{Binding postImage}"
+                                       />
+                                </VerticalStackLayout>
+                            </Border>
+                        </DataTemplate>
+                    </CollectionView.ItemTemplate>
+                </CollectionView>
+
+            </VerticalStackLayout>
+            
+            
+        </ScrollView>
+        <VerticalStackLayout Grid.Column="1" Margin="20,20,20,0">
+            <Border
+                Background="White"
+                StrokeShape="RoundRectangle 10"
+                MaximumHeightRequest="450"
+                WidthRequest="400"
+                Padding="0,0,0,10">
+
+                <controls:Calendar
+                    x:Name="calendar"
+                    BackgroundColor="White"
+                    Padding="20,0,20,0"
+                    WidthRequest="400"
+                    MaximumHeightRequest="450"
+                    DayViewCornerRadius="50"
+                    Events="{Binding Events}"
+                    FooterSectionVisible="False"
+                    IsEnabled="False"
+                    TodayOutlineColor="#293a4c"
+                    TodayFillColor="#293a4c"
+                    TodayTextColor="White"
+                   >
+                </controls:Calendar>
+            </Border>
+
+            <Border
+                 Background="White"
+                 StrokeShape="RoundRectangle 10"
+                 MaximumHeightRequest="450"
+                 WidthRequest="400"
+                 Margin="0,20,0,0"
+                 Padding="0,0,0,10">
+
+                <StackLayout Orientation="Vertical">
+                    <Label
+                        x:Name="TodayTitle"
+                        Text="Today's Activities"
+                        FontFamily="MontserratRegular"
+                        Margin="20,20,0,10"
+                        FontAttributes="Bold"
+                        FontSize="20"
+                        />
+                    <ListView 
+                        ItemsSource="{Binding Events}"
+                        x:Name="TodayList"
+                        >
+                        <ListView.ItemTemplate>
+                            <DataTemplate x:DataType="Model:EventModel">
+                                <ViewCell>
+                                    <Label
+                                        Text="{Binding ActivityName}"
+                                        Margin="20,5,0,5"
+                                        FontFamily="MontserratRegular"
+                                        FontSize="16"/>
+                                </ViewCell>
+                            </DataTemplate>
+                        </ListView.ItemTemplate>
+                    </ListView>
+
+                    <Label
+                        x:Name="UpcomingTitle"
+                        Text="Upcoming Activites"
+                        FontFamily="MontserratRegular"
+                        Margin="20,20,0,10"
+                        FontAttributes="Bold"
+                        FontSize="20"
+                        />
+                    <ListView 
+                        ItemsSource="{Binding Events}"
+                        x:Name="UpcomingList">
+                        <ListView.ItemTemplate>
+                            <DataTemplate x:DataType="Model:EventModel">
+                                <ViewCell>
+                                    <Label
+                                        Text="{Binding ActivityName}"
+                                        Margin="20,5,0,5"
+                                        FontFamily="MontserratRegular"
+                                        FontSize="16"/>
+                                </ViewCell>
+                            </DataTemplate>
+                        </ListView.ItemTemplate>
+                    </ListView>
+
+
+                </StackLayout>
+            
+
+            </Border>
+        </VerticalStackLayout>
+    </Grid>
+    
+    
+
+</ContentPage>
+
+
+
